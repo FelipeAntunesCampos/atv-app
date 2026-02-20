@@ -1,5 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View, Image } from 'react-native';
+import AntDesign from '@expo/vector-icons/AntDesign';
+import Ionicons from '@expo/vector-icons/Ionicons';
 
 import favicon from './assets/favicon.png';
 
@@ -7,14 +9,14 @@ export default function App() {
   return (
     <View style={styles.container}>
       <View style={styles.rowContainer}>
-        <Image source={favicon} style={styles.logo} />
+        <AntDesign name="menu" size={24} color="black" />
         
         <View style={styles.textWrapper}>
           <Text style={styles.textStyle}>Fala meu bro</Text>
           <Text>Oi Felipe Campos</Text>
         </View>
 
-        <Image source={favicon} style={styles.logo} />
+        <Ionicons name="person-outline" size={24} color="black" />
       </View>
 
       <StatusBar style="auto" />
