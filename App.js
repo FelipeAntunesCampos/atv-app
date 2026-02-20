@@ -45,6 +45,6 @@ const styles = StyleSheet.create({
   },
   textStyle: {
     fontWeight: 'bold',
-    fontSize: 18,
+    fontSize: 17,
   },
 });
